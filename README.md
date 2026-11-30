@@ -27,7 +27,7 @@ You can also collect data manually, including for non-Atlassian applications, wi
 
 ### Prerequisites
 
-- Node.js 24 or later
+- Node.js 24.15 or later within 24.x, or Node.js 26 or later
 - Docker, for end-to-end tests
 - Corepack, included with supported Node.js releases
 

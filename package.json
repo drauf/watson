@@ -40,7 +40,6 @@
   },
   "devDependencies": {
     "@atlaskit/platform-feature-flags": "2.2.2",
-    "@atlaskit/stylelint-design-system": "5.1.4",
     "@babel/core": "8.1.2",
     "@eslint/compat": "2.1.1",
     "@playwright/test": "1.65.1",
@@ -62,9 +61,9 @@
     "node-gyp": "13.1.0",
     "oxc-transform-react": "0.158.0",
     "rollup": "4.68.5",
-    "stylelint": "17.16.0",
-    "stylelint-config-recess-order": "7.10.0",
-    "stylelint-config-standard": "40.0.0",
+    "stylelint": "18.1.0",
+    "stylelint-config-recess-order": "7.10.2",
+    "stylelint-config-standard": "41.1.0",
     "stylelint-order": "9.0.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.73.0",
@@ -87,7 +86,7 @@
     "predeploy": "yarn build"
   },
   "engines": {
-    "node": ">=24.0.0"
+    "node": "^24.15.0 || >=26.0.0"
   },
   "browserslist": [
     "last 2 chrome versions",

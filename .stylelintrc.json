@@ -1,7 +1,6 @@
 {
   "extends": [
     "stylelint-config-recess-order",
-    "stylelint-config-standard",
-    "@atlaskit/stylelint-design-system"
+    "stylelint-config-standard"
   ]
 }

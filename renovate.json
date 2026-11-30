@@ -45,6 +45,18 @@
       ],
       "groupName": null,
       "automerge": false
+    },
+    {
+      "description": "Update Stylelint and its presets and plugin together",
+      "matchPackageNames": [
+        "stylelint",
+        "stylelint-config-recess-order",
+        "stylelint-config-standard",
+        "stylelint-order"
+      ],
+      "groupName": "Stylelint",
+      "separateMajorMinor": false,
+      "automerge": false
     }
   ],
   "prConcurrentLimit": 20,
