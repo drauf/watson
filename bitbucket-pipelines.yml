@@ -8,9 +8,12 @@ definitions:
         caches:
           - yarn
         script:
-          - YARN_ENABLE_HARDENED_MODE=0 node .yarn/releases/yarn-4.18.1.cjs install --immutable
-          - node .yarn/releases/yarn-4.18.1.cjs lint
-          - node .yarn/releases/yarn-4.18.1.cjs test
+          - >-
+            YARN_RELEASE=".yarn/releases/yarn-$(node -p
+            'require("./package.json").packageManager.split(/[@+]/)[1]').cjs"
+          - YARN_ENABLE_HARDENED_MODE=0 node "$YARN_RELEASE" install --immutable
+          - node "$YARN_RELEASE" lint
+          - node "$YARN_RELEASE" test
 
     - step: &end_to_end_tests
         name: End-to-end tests
