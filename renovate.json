@@ -8,9 +8,10 @@
   "rebaseWhen": "conflicted",
   "packageRules": [
     {
-      "description": "Container registries do not expose release timestamps, so do not treat image updates as permanently pending",
+      "description": "Allow Docker and GitHub tag updates when the release timestamp is unavailable",
       "matchDatasources": [
-        "docker"
+        "docker",
+        "github-tags"
       ],
       "minimumReleaseAgeBehaviour": "timestamp-optional"
     },
