@@ -683,7 +683,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/popup@npm:10.2.4, @atlaskit/popup@npm:^10.2.0":
+"@atlaskit/popup@npm:11.0.4":
+  version: 11.0.4
+  resolution: "@atlaskit/popup@npm:11.0.4"
+  dependencies:
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/layering": "npm:^6.1.0"
+    "@atlaskit/motion": "npm:^10.0.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/popper": "npm:^9.4.0"
+    "@atlaskit/portal": "npm:^7.1.0"
+    "@atlaskit/primitives": "npm:^22.9.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/top-layer": "npm:^8.2.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    bind-event-listener: "npm:^3.0.0"
+    focus-trap: "npm:^2.4.5"
+    memoize-one: "npm:^6.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+    react-dom: ^18.2.0 || ^19.0.0
+  checksum: 10c0/d75884eb3dcbd2dbc1fbd5365f0d7904150a80ca8df217f526280b787aee16ede92e9be2e006be0a19ca35f33a32be43dba9a7be86a800b34a89d7dd9609877d
+  languageName: node
+  linkType: hard
+
+"@atlaskit/popup@npm:^10.2.0":
   version: 10.2.4
   resolution: "@atlaskit/popup@npm:10.2.4"
   dependencies:
@@ -804,6 +832,30 @@ __metadata:
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
   checksum: 10c0/5536a7d5c2b1db2d6a7ea2df2fd9901e2556fa45b0da17096d8868157ba56c115ea5f0bc6ad4b1c6e07a49e183f54943d5c2228f33b5e90ad4376bb55f9cc31e
+  languageName: node
+  linkType: hard
+
+"@atlaskit/primitives@npm:^22.9.0":
+  version: 22.9.0
+  resolution: "@atlaskit/primitives@npm:22.9.0"
+  dependencies:
+    "@atlaskit/analytics-next": "npm:^12.6.0"
+    "@atlaskit/app-provider": "npm:^8.3.0"
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/interaction-context": "npm:^4.1.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/visually-hidden": "npm:^4.4.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    "@emotion/react": "npm:^11.7.1"
+    "@emotion/serialize": "npm:^1.1.0"
+    bind-event-listener: "npm:^3.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/e3c9f1e72aa776c6dcd2435d1c70513bf8d2dcb37e6ca9701f0354d420a6f24faebf0d9d7cff99133e4663929a673a0d7ec53fc51d283c01d06ab650a6b7e4cd
   languageName: node
   linkType: hard
 
@@ -1058,6 +1110,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@atlaskit/tokens@npm:^20.15.0":
+  version: 20.15.0
+  resolution: "@atlaskit/tokens@npm:20.15.0"
+  dependencies:
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@babel/traverse": "npm:^7.23.2"
+    "@babel/types": "npm:^7.20.0"
+    bind-event-listener: "npm:^3.0.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/bec7d9acfa3624d4125d8a519a7704301e93ef5ca6b9b4c8d1a0912aa41ee9b817b62a2f28283d7d53d64628d856b60220db0830ac1ce9a114ddaefd769e6407
+  languageName: node
+  linkType: hard
+
 "@atlaskit/tooltip@npm:^24.3.0":
   version: 24.3.0
   resolution: "@atlaskit/tooltip@npm:24.3.0"
@@ -1168,6 +1237,27 @@ __metadata:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
   checksum: 10c0/e2e3aac4a5f41e0eb2eccd9aa75a1d4bd90a3aae4aed3a1c9c1d1409e32ec7f6360daf967a789615ef0f862c5bc70d6c4a135460ceb896d23804ee4771699c89
+  languageName: node
+  linkType: hard
+
+"@atlaskit/top-layer@npm:^8.2.0":
+  version: 8.2.2
+  resolution: "@atlaskit/top-layer@npm:8.2.2"
+  dependencies:
+    "@atlaskit/browser-apis": "npm:^1.2.0"
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    bind-event-listener: "npm:^3.0.0"
+    raf-schd: "npm:^4.0.3"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+    react-dom: ^18.2.0 || ^19.0.0
+  checksum: 10c0/351a53aea9a8f0d120bc20ea72486c731c3c52bf53cff032def4f796ba3d9ff10d3e8a5d2abc54ea4e8507191ae96158255d7f828d26cacbd318164782cce694
   languageName: node
   linkType: hard
 
@@ -1548,7 +1638,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@compiled/react@npm:2.0.0":
+"@compiled/react@npm:2.0.0, @compiled/react@npm:^2.0.0":
   version: 2.0.0
   resolution: "@compiled/react@npm:2.0.0"
   dependencies:
@@ -9028,7 +9118,7 @@ __metadata:
     "@atlaskit/lozenge": "npm:17.0.8"
     "@atlaskit/pagination": "npm:17.3.4"
     "@atlaskit/platform-feature-flags": "npm:2.2.2"
-    "@atlaskit/popup": "npm:10.2.4"
+    "@atlaskit/popup": "npm:11.0.4"
     "@atlaskit/primitives": "npm:22.7.1"
     "@atlaskit/progress-bar": "npm:5.3.7"
     "@atlaskit/stylelint-design-system": "npm:5.1.4"
