@@ -1,6 +1,7 @@
 import {
   describe, expect, it, vi,
 } from 'vitest';
+// eslint-disable-next-line import-x/extensions -- TypeScript resolves .mjs to the .mts source.
 import { getBuildProvenance } from './buildProvenance.mjs';
 
 const buildTime = new Date('2026-10-01T12:24:00Z');

@@ -58,6 +58,13 @@
       "groupName": "Stylelint",
       "separateMajorMinor": false,
       "automerge": false
+    },
+    {
+      "description": "Skip release age for lockfile maintenance, which has no release timestamp",
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "minimumReleaseAge": null
     }
   ],
   "prConcurrentLimit": 20,
