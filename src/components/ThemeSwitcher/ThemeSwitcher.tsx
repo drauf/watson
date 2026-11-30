@@ -1,8 +1,9 @@
 import { useSetColorMode } from '@atlaskit/app-provider';
 import Button from '@atlaskit/button/new';
-import DropdownMenu, {
-  DropdownItem, DropdownItemGroup, type CustomTriggerProps,
-} from '@atlaskit/dropdown-menu';
+import type { CustomTriggerProps } from '@atlaskit/dropdown-menu';
+import { DropdownItem } from '@atlaskit/dropdown-menu/dropdown-item';
+import { DropdownItemGroup } from '@atlaskit/dropdown-menu/dropdown-item-group';
+import { DropdownMenu } from '@atlaskit/dropdown-menu/dropdown-menu';
 import ThemeIcon from '@atlaskit/icon/core/theme';
 import React from 'react';
 

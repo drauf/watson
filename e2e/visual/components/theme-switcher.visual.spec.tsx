@@ -1,6 +1,9 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('Theme picker visual state', () => {
+  // Keep the popup's opening animation out of the screenshot crop.
+  test.use({ reducedMotion: 'reduce' });
+
   test('renders its menu below the trigger', async ({ mount, page }) => {
     const component = await mount('components/ThemeSwitcher/ThemeSwitcher/Basic');
     const trigger = component.getByTestId('theme-picker--trigger');
@@ -13,6 +16,7 @@ test.describe('Theme picker visual state', () => {
     const [triggerBox, menuBox] = await Promise.all([trigger.boundingBox(), menu.boundingBox()]);
     expect(triggerBox).not.toBeNull();
     expect(menuBox).not.toBeNull();
+    expect(menuBox!.y).toBeGreaterThanOrEqual(triggerBox!.y + triggerBox!.height);
 
     const padding = 8;
     const left = Math.min(triggerBox!.x, menuBox!.x) - padding;

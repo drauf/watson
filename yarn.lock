@@ -248,32 +248,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/dropdown-menu@npm:21.3.3":
-  version: 21.3.3
-  resolution: "@atlaskit/dropdown-menu@npm:21.3.3"
+"@atlaskit/dropdown-menu@npm:22.2.5":
+  version: 22.2.5
+  resolution: "@atlaskit/dropdown-menu@npm:22.2.5"
   dependencies:
     "@atlaskit/button": "npm:^25.8.0"
     "@atlaskit/css": "npm:^1.1.0"
-    "@atlaskit/ds-lib": "npm:^8.0.0"
-    "@atlaskit/icon": "npm:^38.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/icon": "npm:^38.2.0"
     "@atlaskit/layering": "npm:^6.1.0"
-    "@atlaskit/menu": "npm:^11.0.0"
+    "@atlaskit/menu": "npm:^11.1.0"
     "@atlaskit/platform-feature-flags": "npm:^2.2.0"
-    "@atlaskit/popup": "npm:^10.2.0"
-    "@atlaskit/primitives": "npm:^22.7.0"
+    "@atlaskit/popup": "npm:^11.0.0"
+    "@atlaskit/primitives": "npm:^22.9.0"
     "@atlaskit/react-compiler-gating": "npm:^0.2.0"
     "@atlaskit/spinner": "npm:^20.4.0"
     "@atlaskit/theme": "npm:^28.2.0"
-    "@atlaskit/tokens": "npm:^20.12.0"
-    "@atlaskit/top-layer": "npm:^8.0.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/top-layer": "npm:^8.2.0"
     "@atlaskit/visually-hidden": "npm:^4.4.0"
     "@babel/runtime": "npm:^7.0.0"
-    "@compiled/react": "npm:^1.0.2"
+    "@compiled/react": "npm:^2.0.0"
     bind-event-listener: "npm:^3.0.0"
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
-  checksum: 10c0/94745487f1e696f2d34bf58aa4ffdc58767a32b3786a0be5dfa52e7897ece0441c3656f47c9a793935c5267944a7d266e04ab2e9c18ef1283a4f0cc543776e62
+  checksum: 10c0/681bc1a4edd33092f235a831072cb43b677b72890e166579b31ed1edcdf199e7da0b77f78e463deb69a1d49b6839b9be5f8c131cc9726cc5d5492c1141a0efc9
   languageName: node
   linkType: hard
 
@@ -412,7 +412,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/icon@npm:38.1.0, @atlaskit/icon@npm:^38.1.0":
+"@atlaskit/icon@npm:38.1.0":
   version: 38.1.0
   resolution: "@atlaskit/icon@npm:38.1.0"
   dependencies:
@@ -439,6 +439,21 @@ __metadata:
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
   checksum: 10c0/a9ed8723d269a6c6ffccc1a108eb4e9be49a306baac48120930120e7dbde56cf6e1c0188a1678e4b8ec84ef30b707fdf7d1898e720155eae2f2000320e817330
+  languageName: node
+  linkType: hard
+
+"@atlaskit/icon@npm:^38.2.0":
+  version: 38.2.0
+  resolution: "@atlaskit/icon@npm:38.2.0"
+  dependencies:
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tile": "npm:^5.0.0"
+    "@atlaskit/tokens": "npm:^20.14.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^1.0.2"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/c411ec92031b2c1d63903e333e5da7c9b3feb5adaecc92dde231ec6a2b3bbe4b65df72f98c7c4816036d425dbf960765ce6cb9a160a3aac288b16a84a2e19570
   languageName: node
   linkType: hard
 
@@ -533,23 +548,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/menu@npm:^11.0.0":
-  version: 11.0.0
-  resolution: "@atlaskit/menu@npm:11.0.0"
+"@atlaskit/menu@npm:^11.1.0":
+  version: 11.1.0
+  resolution: "@atlaskit/menu@npm:11.1.0"
   dependencies:
-    "@atlaskit/app-provider": "npm:^7.0.0"
+    "@atlaskit/app-provider": "npm:^8.3.0"
     "@atlaskit/css": "npm:^1.1.0"
     "@atlaskit/interaction-context": "npm:^4.1.0"
     "@atlaskit/platform-feature-flags": "npm:^2.2.0"
-    "@atlaskit/primitives": "npm:^22.5.0"
+    "@atlaskit/primitives": "npm:^22.8.0"
     "@atlaskit/react-compiler-gating": "npm:^0.2.0"
-    "@atlaskit/tokens": "npm:^18.1.0"
+    "@atlaskit/tokens": "npm:^20.14.0"
     "@babel/runtime": "npm:^7.0.0"
-    "@compiled/react": "npm:^1.0.2"
+    "@compiled/react": "npm:^2.0.0"
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
-  checksum: 10c0/255081918dafa6329e19ffd8c0e310e0a0eb406d7b5c252ed7555e1638eb76c4c0a3a7bfa7e7c514d58b605882a4e1d11fc040f5ce68289f36b3c588eeb7ea13
+  checksum: 10c0/8184e4ea31fb359dd2f2a6f98ccfe75e9eae1a5f123fefab76cfa2c98452bf1604ed859c9bf9003e37c44d6ebf33f9c75f7b276111da57e83f1315d83443cd38
   languageName: node
   linkType: hard
 
@@ -739,6 +754,34 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@atlaskit/popup@npm:^11.0.0":
+  version: 11.0.5
+  resolution: "@atlaskit/popup@npm:11.0.5"
+  dependencies:
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/layering": "npm:^6.1.0"
+    "@atlaskit/motion": "npm:^10.0.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/popper": "npm:^9.4.0"
+    "@atlaskit/portal": "npm:^7.1.0"
+    "@atlaskit/primitives": "npm:^22.9.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/top-layer": "npm:^8.2.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    bind-event-listener: "npm:^3.0.0"
+    focus-trap: "npm:^2.4.5"
+    memoize-one: "npm:^6.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+    react-dom: ^18.2.0 || ^19.0.0
+  checksum: 10c0/c1b5229e2da747b9ab090f6cc322b5b30e660cbdb2f985cb159df779ebe25dcb955dca5c79bfb8a375f16d802b458d9a694def6981948265e85cbd755ecf90e6
+  languageName: node
+  linkType: hard
+
 "@atlaskit/portal@npm:^6.4.0":
   version: 6.4.0
   resolution: "@atlaskit/portal@npm:6.4.0"
@@ -835,7 +878,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/primitives@npm:^22.9.0":
+"@atlaskit/primitives@npm:^22.8.0, @atlaskit/primitives@npm:^22.9.0":
   version: 22.9.0
   resolution: "@atlaskit/primitives@npm:22.9.0"
   dependencies:
@@ -1029,7 +1072,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/tokens@npm:^18.0.0, @atlaskit/tokens@npm:^18.1.0":
+"@atlaskit/tokens@npm:^18.0.0":
   version: 18.2.0
   resolution: "@atlaskit/tokens@npm:18.2.0"
   dependencies:
@@ -1097,7 +1140,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/tokens@npm:^20.15.0":
+"@atlaskit/tokens@npm:^20.14.0, @atlaskit/tokens@npm:^20.15.0":
   version: 20.15.0
   resolution: "@atlaskit/tokens@npm:20.15.0"
   dependencies:
@@ -8626,7 +8669,7 @@ __metadata:
     "@atlaskit/app-provider": "npm:8.3.0"
     "@atlaskit/button": "npm:25.8.1"
     "@atlaskit/css-reset": "npm:8.4.10"
-    "@atlaskit/dropdown-menu": "npm:21.3.3"
+    "@atlaskit/dropdown-menu": "npm:22.2.5"
     "@atlaskit/empty-state": "npm:12.2.4"
     "@atlaskit/form": "npm:18.3.3"
     "@atlaskit/heading": "npm:8.0.0"
