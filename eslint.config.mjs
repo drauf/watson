@@ -1,10 +1,18 @@
+import { fixupPluginRules } from '@eslint/compat';
 import { configs, plugins } from 'eslint-config-airbnb-extended';
 
 export default [
   {
     ignores: ['build/**'],
   },
-  ...Object.values(plugins),
+  ...Object.values({
+    ...plugins,
+    // eslint-plugin-react still uses rule context APIs removed in ESLint 10.
+    react: {
+      ...plugins.react,
+      plugins: { react: fixupPluginRules(plugins.react.plugins.react) },
+    },
+  }),
   ...configs.base.all,
   ...configs.react.all,
   {
