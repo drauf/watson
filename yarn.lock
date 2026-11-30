@@ -290,6 +290,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@atlaskit/ds-lib@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "@atlaskit/ds-lib@npm:9.0.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.0.0"
+    bind-event-listener: "npm:^3.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/b187ebd2a7a1de82a92dec323eced2d72298f39b9d100747812c5c30b3fbd03821a1c335151df6ceeca91af2c0d9e001b642c6de93c95837ff16e5a54a24370f
+  languageName: node
+  linkType: hard
+
 "@atlaskit/empty-state@npm:12.2.4":
   version: 12.2.4
   resolution: "@atlaskit/empty-state@npm:12.2.4"
@@ -863,19 +876,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/textfield@npm:10.3.1":
-  version: 10.3.1
-  resolution: "@atlaskit/textfield@npm:10.3.1"
+"@atlaskit/textfield@npm:11.0.0":
+  version: 11.0.0
+  resolution: "@atlaskit/textfield@npm:11.0.0"
   dependencies:
     "@atlaskit/analytics-next": "npm:^12.6.0"
     "@atlaskit/platform-feature-flags": "npm:^2.2.0"
     "@atlaskit/react-compiler-gating": "npm:^0.2.0"
-    "@atlaskit/tokens": "npm:^20.11.0"
+    "@atlaskit/tokens": "npm:^20.13.0"
     "@babel/runtime": "npm:^7.0.0"
     "@compiled/react": "npm:^1.0.2"
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
-  checksum: 10c0/b2aa87cdab96de8b21711fca780327c8d587b297632fff7888727d7131399e17e7fcddce83d7f327738c7784137032f00cc7bac0fd92f5311a25f127db6726d4
+  checksum: 10c0/c458c37b88890a8834baac3b9aa1c12890efe65fe818bb3f83552585f10121c0027bd2be0ffb7b599af84dced787f654a783c1ca31c5ddd2d7655fda30874ac6
   languageName: node
   linkType: hard
 
@@ -1025,6 +1038,23 @@ __metadata:
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
   checksum: 10c0/38ea36a032abf51752f72e7f093530380725b848f19088d0d994260384a7e58aa24f7a804a7baac54253fb22b04875e7bd0ab8f2f1b2c9ba50ef6dccc349c542
+  languageName: node
+  linkType: hard
+
+"@atlaskit/tokens@npm:^20.13.0":
+  version: 20.14.0
+  resolution: "@atlaskit/tokens@npm:20.14.0"
+  dependencies:
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@babel/traverse": "npm:^7.23.2"
+    "@babel/types": "npm:^7.20.0"
+    bind-event-listener: "npm:^3.0.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/e1751a21722cc5ef053f5427255177bc650763526ac58d588e6b4531facbcdc74fad971a0c587ff29f2e710400f83375659bc6b41dd8dfcaa90a853407e754f5
   languageName: node
   linkType: hard
 
@@ -9002,7 +9032,7 @@ __metadata:
     "@atlaskit/primitives": "npm:22.7.1"
     "@atlaskit/progress-bar": "npm:5.3.7"
     "@atlaskit/stylelint-design-system": "npm:5.1.4"
-    "@atlaskit/textfield": "npm:10.3.1"
+    "@atlaskit/textfield": "npm:11.0.0"
     "@atlaskit/tokens": "npm:20.12.0"
     "@babel/core": "npm:8.1.2"
     "@compiled/react": "npm:2.0.0"
