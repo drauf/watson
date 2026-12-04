@@ -94,7 +94,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/button@npm:25.8.3, @atlaskit/button@npm:^25.4.0, @atlaskit/button@npm:^25.8.0":
+"@atlaskit/button@npm:25.8.4":
+  version: 25.8.4
+  resolution: "@atlaskit/button@npm:25.8.4"
+  dependencies:
+    "@atlaskit/analytics-next": "npm:^12.6.0"
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/focus-ring": "npm:^6.0.0"
+    "@atlaskit/icon": "npm:^38.3.0"
+    "@atlaskit/interaction-context": "npm:^4.1.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/primitives": "npm:^22.9.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/spinner": "npm:^20.4.0"
+    "@atlaskit/theme": "npm:^28.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/tooltip": "npm:^24.4.0"
+    "@atlaskit/visually-hidden": "npm:^4.4.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    "@emotion/react": "npm:^11.7.1"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/666200d8f29ad1431d400b95a6c25b2ffb461ee5c2c3f435ef37a6d061cb62fa6b2f00f9df4f509420d2f33a5cea89e9d8280e5f5796de6736ef0218f60e09fe
+  languageName: node
+  linkType: hard
+
+"@atlaskit/button@npm:^25.4.0, @atlaskit/button@npm:^25.8.0":
   version: 25.8.3
   resolution: "@atlaskit/button@npm:25.8.3"
   dependencies:
@@ -146,14 +173,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/dropdown-menu@npm:22.2.5":
-  version: 22.2.5
-  resolution: "@atlaskit/dropdown-menu@npm:22.2.5"
+"@atlaskit/dropdown-menu@npm:22.2.7":
+  version: 22.2.7
+  resolution: "@atlaskit/dropdown-menu@npm:22.2.7"
   dependencies:
     "@atlaskit/button": "npm:^25.8.0"
     "@atlaskit/css": "npm:^1.1.0"
     "@atlaskit/ds-lib": "npm:^9.0.0"
-    "@atlaskit/icon": "npm:^38.2.0"
+    "@atlaskit/icon": "npm:^38.3.0"
     "@atlaskit/layering": "npm:^6.1.0"
     "@atlaskit/menu": "npm:^11.1.0"
     "@atlaskit/platform-feature-flags": "npm:^2.2.0"
@@ -171,7 +198,7 @@ __metadata:
   peerDependencies:
     react: ^18.2.0 || ^19.0.0
     react-dom: ^18.2.0 || ^19.0.0
-  checksum: 10c0/681bc1a4edd33092f235a831072cb43b677b72890e166579b31ed1edcdf199e7da0b77f78e463deb69a1d49b6839b9be5f8c131cc9726cc5d5492c1141a0efc9
+  checksum: 10c0/42b1c1787bea13c6442929b535e95d2792b7e870224de6eeac6e4e70624fee14bef2926629a84189ec4411612aa9763e564ae2410096c351cf760ff5f80e8a91
   languageName: node
   linkType: hard
 
@@ -284,7 +311,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/icon@npm:38.2.0, @atlaskit/icon@npm:^38.1.0, @atlaskit/icon@npm:^38.2.0":
+"@atlaskit/icon@npm:38.3.0, @atlaskit/icon@npm:^38.3.0":
+  version: 38.3.0
+  resolution: "@atlaskit/icon@npm:38.3.0"
+  dependencies:
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tile": "npm:^5.0.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/a4a29ceb2183bd22f7bc38e296fc431b7a2574ff3e4cc29c181241793c312d2dd6c091b8a5e30890b82782ccc485fa8b74d3afa3079223f1bca8079640bf3015
+  languageName: node
+  linkType: hard
+
+"@atlaskit/icon@npm:^38.1.0, @atlaskit/icon@npm:^38.2.0":
   version: 38.2.0
   resolution: "@atlaskit/icon@npm:38.2.0"
   dependencies:
@@ -440,7 +482,35 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/popup@npm:11.0.5, @atlaskit/popup@npm:^11.0.0":
+"@atlaskit/popup@npm:11.0.6":
+  version: 11.0.6
+  resolution: "@atlaskit/popup@npm:11.0.6"
+  dependencies:
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/layering": "npm:^6.1.0"
+    "@atlaskit/motion": "npm:^10.0.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/popper": "npm:^9.4.0"
+    "@atlaskit/portal": "npm:^7.1.0"
+    "@atlaskit/primitives": "npm:^22.9.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/top-layer": "npm:^8.2.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    bind-event-listener: "npm:^3.0.0"
+    focus-trap: "npm:^2.4.5"
+    memoize-one: "npm:^6.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+    react-dom: ^18.2.0 || ^19.0.0
+  checksum: 10c0/6ae2c1dac85d28100dca7541e8cacc26201bbf13001af058d71192a15cd57e78b5876113a4e7a645179fa330d480f07b4dbbfb39faafc7923644814ea886825e
+  languageName: node
+  linkType: hard
+
+"@atlaskit/popup@npm:^11.0.0":
   version: 11.0.5
   resolution: "@atlaskit/popup@npm:11.0.5"
   dependencies:
@@ -1828,184 +1898,184 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-arm-eabi@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-android-arm-eabi@npm:4.68.9"
+"@rollup/rollup-android-arm-eabi@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-android-arm-eabi@npm:4.69.2"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-arm64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-android-arm64@npm:4.68.9"
+"@rollup/rollup-android-arm64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-android-arm64@npm:4.69.2"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-android-x64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-android-x64@npm:4.68.9"
+"@rollup/rollup-android-x64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-android-x64@npm:4.69.2"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-darwin-arm64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-darwin-arm64@npm:4.68.9"
+"@rollup/rollup-darwin-arm64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-darwin-arm64@npm:4.69.2"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-darwin-x64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-darwin-x64@npm:4.68.9"
+"@rollup/rollup-darwin-x64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-darwin-x64@npm:4.69.2"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-freebsd-arm64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-freebsd-arm64@npm:4.68.9"
+"@rollup/rollup-freebsd-arm64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-freebsd-arm64@npm:4.69.2"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-freebsd-x64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-freebsd-x64@npm:4.68.9"
+"@rollup/rollup-freebsd-x64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-freebsd-x64@npm:4.69.2"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm-gnueabihf@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-arm-gnueabihf@npm:4.68.9"
+"@rollup/rollup-linux-arm-gnueabihf@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-arm-gnueabihf@npm:4.69.2"
   conditions: os=linux & cpu=arm & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm-musleabihf@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-arm-musleabihf@npm:4.68.9"
+"@rollup/rollup-linux-arm-musleabihf@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-arm-musleabihf@npm:4.69.2"
   conditions: os=linux & cpu=arm & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-arm64-gnu@npm:4.68.9"
+"@rollup/rollup-linux-arm64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-arm64-gnu@npm:4.69.2"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-arm64-musl@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-arm64-musl@npm:4.68.9"
+"@rollup/rollup-linux-arm64-musl@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-arm64-musl@npm:4.69.2"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-loong64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-loong64-gnu@npm:4.68.9"
+"@rollup/rollup-linux-loong64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-loong64-gnu@npm:4.69.2"
   conditions: os=linux & cpu=loong64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-loong64-musl@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-loong64-musl@npm:4.68.9"
+"@rollup/rollup-linux-loong64-musl@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-loong64-musl@npm:4.69.2"
   conditions: os=linux & cpu=loong64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-ppc64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-ppc64-gnu@npm:4.68.9"
+"@rollup/rollup-linux-ppc64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-ppc64-gnu@npm:4.69.2"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-ppc64-musl@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-ppc64-musl@npm:4.68.9"
+"@rollup/rollup-linux-ppc64-musl@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-ppc64-musl@npm:4.69.2"
   conditions: os=linux & cpu=ppc64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-riscv64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-riscv64-gnu@npm:4.68.9"
+"@rollup/rollup-linux-riscv64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-riscv64-gnu@npm:4.69.2"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-riscv64-musl@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-riscv64-musl@npm:4.68.9"
+"@rollup/rollup-linux-riscv64-musl@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-riscv64-musl@npm:4.69.2"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-s390x-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-s390x-gnu@npm:4.68.9"
+"@rollup/rollup-linux-s390x-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-s390x-gnu@npm:4.69.2"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-x64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-x64-gnu@npm:4.68.9"
+"@rollup/rollup-linux-x64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-x64-gnu@npm:4.69.2"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@rollup/rollup-linux-x64-musl@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-linux-x64-musl@npm:4.68.9"
+"@rollup/rollup-linux-x64-musl@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-linux-x64-musl@npm:4.69.2"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@rollup/rollup-openbsd-x64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-openbsd-x64@npm:4.68.9"
+"@rollup/rollup-openbsd-x64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-openbsd-x64@npm:4.69.2"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-openharmony-arm64@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-openharmony-arm64@npm:4.68.9"
+"@rollup/rollup-openharmony-arm64@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-openharmony-arm64@npm:4.69.2"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-arm64-msvc@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-win32-arm64-msvc@npm:4.68.9"
+"@rollup/rollup-win32-arm64-msvc@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-win32-arm64-msvc@npm:4.69.2"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-ia32-msvc@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-win32-ia32-msvc@npm:4.68.9"
+"@rollup/rollup-win32-ia32-msvc@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-win32-ia32-msvc@npm:4.69.2"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-x64-gnu@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-win32-x64-gnu@npm:4.68.9"
+"@rollup/rollup-win32-x64-gnu@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-win32-x64-gnu@npm:4.69.2"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@rollup/rollup-win32-x64-msvc@npm:4.68.9":
-  version: 4.68.9
-  resolution: "@rollup/rollup-win32-x64-msvc@npm:4.68.9"
+"@rollup/rollup-win32-x64-msvc@npm:4.69.2":
+  version: 4.69.2
+  resolution: "@rollup/rollup-win32-x64-msvc@npm:4.69.2"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -2063,22 +2133,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/react-virtual@npm:3.14.28":
-  version: 3.14.28
-  resolution: "@tanstack/react-virtual@npm:3.14.28"
+"@tanstack/react-virtual@npm:3.14.31":
+  version: 3.14.31
+  resolution: "@tanstack/react-virtual@npm:3.14.31"
   dependencies:
-    "@tanstack/virtual-core": "npm:3.19.13"
+    "@tanstack/virtual-core": "npm:3.19.16"
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/82c4667e17476769ac87f0e5c6deb6180dbbd364cf4a8dce3c1a58ec9699bbb40ef51cf18232d322c53dd001e4bff090ba1b7981c7723e49aa8e3bc6a27562b7
+  checksum: 10c0/e3dc776f35462e2d390d400cb41df2c65ed54e0537a285e11bc1b06f015c24348f1626b8541b5a1e3ad6bffa88e38fa2eb4f41006aff61db258b6f559618c1ce
   languageName: node
   linkType: hard
 
-"@tanstack/virtual-core@npm:3.19.13":
-  version: 3.19.13
-  resolution: "@tanstack/virtual-core@npm:3.19.13"
-  checksum: 10c0/c28d58fa76035e9fe78f8c1b69e859d37baca86a111775c9f2e041d703950f67e5bde05c67dcf5664e4d5ba7a550623020a80005cb7d96193f3566af49bc1f3f
+"@tanstack/virtual-core@npm:3.19.16":
+  version: 3.19.16
+  resolution: "@tanstack/virtual-core@npm:3.19.16"
+  checksum: 10c0/85709ff3f798d2e4f939f52cda382e6a5d9a7d29741ef2c1ffa1f3ab19511e119f48b059410130178f012ff4cc0a16e428e1bc7a56875bbc12b1c15e14b36536
   languageName: node
   linkType: hard
 
@@ -6316,9 +6386,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"recharts@npm:3.11.2":
-  version: 3.11.2
-  resolution: "recharts@npm:3.11.2"
+"recharts@npm:3.11.3":
+  version: 3.11.3
+  resolution: "recharts@npm:3.11.3"
   dependencies:
     "@reduxjs/toolkit": "npm:^1.9.0 || 2.x.x"
     decimal.js-light: "npm:^2.5.1"
@@ -6338,7 +6408,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: 10c0/83f9e2d7e5479b83e534a0649651cf4114ab3ca71e06ab24fab683860f78eabed051bfeaf0c8242be443c5c49fa16aeda4fda95510b70be579b5fa3e9abc4ad2
+  checksum: 10c0/11259ba79dda8b96f5602cbf683d9b0f97bf84c4d7d4396a1814b97dbfff4998df239992717ca14f8a418bbdb40bd6e8f84631708fe6b34cf32a93f5b4808c68
   languageName: node
   linkType: hard
 
@@ -6554,36 +6624,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rollup@npm:4.68.9":
-  version: 4.68.9
-  resolution: "rollup@npm:4.68.9"
+"rollup@npm:4.69.2":
+  version: 4.69.2
+  resolution: "rollup@npm:4.69.2"
   dependencies:
-    "@rollup/rollup-android-arm-eabi": "npm:4.68.9"
-    "@rollup/rollup-android-arm64": "npm:4.68.9"
-    "@rollup/rollup-android-x64": "npm:4.68.9"
-    "@rollup/rollup-darwin-arm64": "npm:4.68.9"
-    "@rollup/rollup-darwin-x64": "npm:4.68.9"
-    "@rollup/rollup-freebsd-arm64": "npm:4.68.9"
-    "@rollup/rollup-freebsd-x64": "npm:4.68.9"
-    "@rollup/rollup-linux-arm-gnueabihf": "npm:4.68.9"
-    "@rollup/rollup-linux-arm-musleabihf": "npm:4.68.9"
-    "@rollup/rollup-linux-arm64-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-arm64-musl": "npm:4.68.9"
-    "@rollup/rollup-linux-loong64-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-loong64-musl": "npm:4.68.9"
-    "@rollup/rollup-linux-ppc64-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-ppc64-musl": "npm:4.68.9"
-    "@rollup/rollup-linux-riscv64-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-riscv64-musl": "npm:4.68.9"
-    "@rollup/rollup-linux-s390x-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-x64-gnu": "npm:4.68.9"
-    "@rollup/rollup-linux-x64-musl": "npm:4.68.9"
-    "@rollup/rollup-openbsd-x64": "npm:4.68.9"
-    "@rollup/rollup-openharmony-arm64": "npm:4.68.9"
-    "@rollup/rollup-win32-arm64-msvc": "npm:4.68.9"
-    "@rollup/rollup-win32-ia32-msvc": "npm:4.68.9"
-    "@rollup/rollup-win32-x64-gnu": "npm:4.68.9"
-    "@rollup/rollup-win32-x64-msvc": "npm:4.68.9"
+    "@rollup/rollup-android-arm-eabi": "npm:4.69.2"
+    "@rollup/rollup-android-arm64": "npm:4.69.2"
+    "@rollup/rollup-android-x64": "npm:4.69.2"
+    "@rollup/rollup-darwin-arm64": "npm:4.69.2"
+    "@rollup/rollup-darwin-x64": "npm:4.69.2"
+    "@rollup/rollup-freebsd-arm64": "npm:4.69.2"
+    "@rollup/rollup-freebsd-x64": "npm:4.69.2"
+    "@rollup/rollup-linux-arm-gnueabihf": "npm:4.69.2"
+    "@rollup/rollup-linux-arm-musleabihf": "npm:4.69.2"
+    "@rollup/rollup-linux-arm64-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-arm64-musl": "npm:4.69.2"
+    "@rollup/rollup-linux-loong64-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-loong64-musl": "npm:4.69.2"
+    "@rollup/rollup-linux-ppc64-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-ppc64-musl": "npm:4.69.2"
+    "@rollup/rollup-linux-riscv64-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-riscv64-musl": "npm:4.69.2"
+    "@rollup/rollup-linux-s390x-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-x64-gnu": "npm:4.69.2"
+    "@rollup/rollup-linux-x64-musl": "npm:4.69.2"
+    "@rollup/rollup-openbsd-x64": "npm:4.69.2"
+    "@rollup/rollup-openharmony-arm64": "npm:4.69.2"
+    "@rollup/rollup-win32-arm64-msvc": "npm:4.69.2"
+    "@rollup/rollup-win32-ia32-msvc": "npm:4.69.2"
+    "@rollup/rollup-win32-x64-gnu": "npm:4.69.2"
+    "@rollup/rollup-win32-x64-msvc": "npm:4.69.2"
     "@types/estree": "npm:^1.0.10"
     fsevents: "npm:~2.3.2"
   dependenciesMeta:
@@ -6643,7 +6713,7 @@ __metadata:
       optional: true
   bin:
     rollup: dist/bin/rollup
-  checksum: 10c0/7abda0105ddaf9a5704ac774ac732add8ecdbffc8054c3db9f36b8eb3ade837bda6c872cc58b9f5aa61c2fe3869365d1bee32e2a0707c0a309f139c01f59be91
+  checksum: 10c0/e923da42a4281e3b0ed066ade4c8b44faf99aabc14c216ae759175562aa1a414de4be9faae24deb87612a2c9c9306ba03a2d09c5fac2a73dbf72e67aa4b54b12
   languageName: node
   linkType: hard
 
@@ -7628,17 +7698,17 @@ __metadata:
   resolution: "watson@workspace:."
   dependencies:
     "@atlaskit/app-provider": "npm:8.3.0"
-    "@atlaskit/button": "npm:25.8.3"
+    "@atlaskit/button": "npm:25.8.4"
     "@atlaskit/css-reset": "npm:8.4.10"
-    "@atlaskit/dropdown-menu": "npm:22.2.5"
+    "@atlaskit/dropdown-menu": "npm:22.2.7"
     "@atlaskit/empty-state": "npm:12.2.4"
     "@atlaskit/form": "npm:18.3.4"
     "@atlaskit/heading": "npm:8.0.0"
-    "@atlaskit/icon": "npm:38.2.0"
+    "@atlaskit/icon": "npm:38.3.0"
     "@atlaskit/lozenge": "npm:17.0.11"
     "@atlaskit/pagination": "npm:17.3.5"
     "@atlaskit/platform-feature-flags": "npm:2.2.2"
-    "@atlaskit/popup": "npm:11.0.5"
+    "@atlaskit/popup": "npm:11.0.6"
     "@atlaskit/primitives": "npm:22.9.0"
     "@atlaskit/progress-bar": "npm:5.3.7"
     "@atlaskit/textfield": "npm:11.0.1"
@@ -7647,7 +7717,7 @@ __metadata:
     "@compiled/react": "npm:2.0.0"
     "@eslint/compat": "npm:2.1.1"
     "@playwright/test": "npm:1.65.1"
-    "@tanstack/react-virtual": "npm:3.14.28"
+    "@tanstack/react-virtual": "npm:3.14.31"
     "@testing-library/dom": "npm:10.4.2"
     "@testing-library/jest-dom": "npm:8.0.0"
     "@testing-library/react": "npm:16.3.3"
@@ -7671,8 +7741,8 @@ __metadata:
     react-dropzone: "npm:20.2.1"
     react-is: "npm:19.3.1"
     react-router-dom: "npm:7.18.7"
-    recharts: "npm:3.11.2"
-    rollup: "npm:4.68.9"
+    recharts: "npm:3.11.3"
+    rollup: "npm:4.69.2"
     stylelint: "npm:18.1.0"
     stylelint-config-recess-order: "npm:7.10.2"
     stylelint-config-standard: "npm:41.1.0"
