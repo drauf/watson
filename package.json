@@ -61,7 +61,7 @@
     "node-gyp": "13.1.0",
     "oxc-transform-react": "0.158.0",
     "rollup": "4.69.2",
-    "stylelint": "18.1.0",
+    "stylelint": "18.2.0",
     "stylelint-config-recess-order": "7.10.2",
     "stylelint-config-standard": "41.1.0",
     "stylelint-order": "9.0.0",
