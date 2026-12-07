@@ -16,6 +16,19 @@
       "minimumReleaseAgeBehaviour": "timestamp-optional"
     },
     {
+      "description": "Automerge updates and lockfile maintenance once CI passes",
+      "matchUpdateTypes": [
+        "major",
+        "minor",
+        "patch",
+        "pin",
+        "digest",
+        "pinDigest",
+        "lockFileMaintenance"
+      ],
+      "automerge": true
+    },
+    {
       "groupName": "CI and tooling",
       "matchUpdateTypes": [
         "minor",
@@ -23,8 +36,7 @@
         "pin",
         "digest",
         "pinDigest"
-      ],
-      "automerge": true
+      ]
     },
     {
       "groupName": "npm dependencies",
@@ -40,12 +52,11 @@
       ]
     },
     {
-      "description": "Keep major updates separate and require manual merging",
+      "description": "Keep major updates in separate PRs",
       "matchUpdateTypes": [
         "major"
       ],
-      "groupName": null,
-      "automerge": false
+      "groupName": null
     },
     {
       "description": "Update Stylelint and its presets and plugin together",
@@ -56,8 +67,7 @@
         "stylelint-order"
       ],
       "groupName": "Stylelint",
-      "separateMajorMinor": false,
-      "automerge": false
+      "separateMajorMinor": false
     },
     {
       "description": "Skip release age for lockfile maintenance, which has no release timestamp",
