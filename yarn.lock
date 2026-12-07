@@ -352,6 +352,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@atlaskit/interaction-context@npm:^4.3.0":
+  version: 4.3.0
+  resolution: "@atlaskit/interaction-context@npm:4.3.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.0.0"
+  peerDependencies:
+    react: ^18.2.0
+  checksum: 10c0/f2cd341ffd13b7495440adb72787eb36e8ad47db12a3523efb4c9d1a08718c3f07135f6ddde464f40b35b066771c41d5aa458e29556ef78f9a86e2ffc3e8a265
+  languageName: node
+  linkType: hard
+
 "@atlaskit/layering@npm:^6.1.0":
   version: 6.1.0
   resolution: "@atlaskit/layering@npm:6.1.0"
@@ -554,7 +565,32 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atlaskit/primitives@npm:22.9.0, @atlaskit/primitives@npm:^22.5.0, @atlaskit/primitives@npm:^22.8.0, @atlaskit/primitives@npm:^22.9.0":
+"@atlaskit/primitives@npm:23.0.0":
+  version: 23.0.0
+  resolution: "@atlaskit/primitives@npm:23.0.0"
+  dependencies:
+    "@atlaskit/analytics-next": "npm:^12.6.0"
+    "@atlaskit/app-provider": "npm:^8.3.0"
+    "@atlaskit/css": "npm:^1.1.0"
+    "@atlaskit/ds-lib": "npm:^9.0.0"
+    "@atlaskit/interaction-context": "npm:^4.3.0"
+    "@atlaskit/platform-feature-flags": "npm:^2.2.0"
+    "@atlaskit/react-compiler-gating": "npm:^0.2.0"
+    "@atlaskit/tokens": "npm:^20.15.0"
+    "@atlaskit/visually-hidden": "npm:^4.4.0"
+    "@babel/runtime": "npm:^7.0.0"
+    "@compiled/react": "npm:^2.0.0"
+    "@emotion/react": "npm:^11.7.1"
+    "@emotion/serialize": "npm:^1.1.0"
+    bind-event-listener: "npm:^3.0.0"
+    tiny-invariant: "npm:^1.2.0"
+  peerDependencies:
+    react: ^18.2.0 || ^19.0.0
+  checksum: 10c0/f0170d29668ab5eac0c39174ac392424da14109566b6f20aa57f61f11f7b465d12094c5243744dbaea2e67ffa5fd52dc72bd4cbe2d21fcddf1267276334c2634
+  languageName: node
+  linkType: hard
+
+"@atlaskit/primitives@npm:^22.5.0, @atlaskit/primitives@npm:^22.8.0, @atlaskit/primitives@npm:^22.9.0":
   version: 22.9.0
   resolution: "@atlaskit/primitives@npm:22.9.0"
   dependencies:
@@ -7709,7 +7745,7 @@ __metadata:
     "@atlaskit/pagination": "npm:17.3.5"
     "@atlaskit/platform-feature-flags": "npm:2.2.2"
     "@atlaskit/popup": "npm:11.0.6"
-    "@atlaskit/primitives": "npm:22.9.0"
+    "@atlaskit/primitives": "npm:23.0.0"
     "@atlaskit/progress-bar": "npm:5.3.7"
     "@atlaskit/textfield": "npm:11.0.1"
     "@atlaskit/tokens": "npm:20.15.0"
